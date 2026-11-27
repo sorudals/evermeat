@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EVERMEAT 에버미트 — 3D 프린팅 기반 대체육</title>
+  <meta
+    name="description"
+    content="에버미트(EVERMEAT®)는 3D 프린팅 정밀 적층 기술로 고기의 근섬유 결(결)과 단백질·지방 마블링의 조화를 설계하는 대체육 브랜드입니다."
+  />
+  <meta
+    name="keywords"
+    content="에버미트, EVERMEAT, 3D 프린팅 대체육, 3D 프린트 고기, 대체육, 식물성 스테이크, 마블링 대체육, 푸드테크"
+  />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="EVERMEAT® 에버미트 — 고기의 결, 3D로 설계하다" />
+  <meta
+    property="og:description"
+    content="3D 프린팅 듀얼 노즐 정밀 적층으로 완성한 근섬유 식감과 단백질·지방 마블링의 조화. 에버미트 공식 브랜드 페이지."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:image" content="assets/hero-steak.jpg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Brand",
+      "name": "EVERMEAT (에버미트)",
+      "alternateName": ["에버미트", "EVERMEAT"],
+      "description": "3D 프린팅 정밀 적층 기술로 고기의 근섬유 결(결)과 단백질·지방 마블링의 조화를 구현하는 대체육 브랜드",
+      "email": "sorudals@gmail.com"
+    }
+  </script>
+
+  <!-- Typography: Hahmlet (Korean sculptural serif) + Bricolage Grotesque (Latin brand display) + Pretendard (Korean body/UI) + JetBrains Mono (telemetry) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Hahmlet:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    as="style"
+    crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문으로 바로가기</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="#top" aria-label="EVERMEAT 에버미트 홈">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="10" fill="#240D0E"/>
+          <path d="M14 20C22 17 30 23 38 20C44 17.7 48 18.5 50 19.5" stroke="#E8DBC5" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M14 32C22 29 30 35 38 32C44 29.7 48 30.5 50 31.5" stroke="#C83E3B" stroke-width="4.6" stroke-linecap="round"/>
+          <path d="M14 44C22 41 30 47 38 44C44 41.7 48 42.5 50 43.5" stroke="#E8DBC5" stroke-width="3.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <strong class="brand-en">EVERMEAT</strong>
+          <span class="brand-ko">에버미트</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#why-3d">왜 3D인가</a>
+        <a href="#simulator">3D 적층 공정</a>
+        <a href="#cuts">제품 라인업</a>
+        <a href="#archive">브랜드 기록</a>
+        <a href="#contact">협업 문의</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="#contact">샘플 · 파트너십 문의</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="메뉴 열기"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="모바일 메뉴">
+        <a href="#why-3d">왜 3D인가</a>
+        <a href="#simulator">3D 적층 공정</a>
+        <a href="#cuts">제품 라인업</a>
+        <a href="#archive">브랜드 기록</a>
+        <a href="#contact">협업 문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/hero-steak.jpg"
+          alt="에버미트 3D 프린팅으로 구현된 미세 근섬유 결과 마블링 스테이크 단면"
+          class="hero-img"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            고기의 결,<br />
+            3D로 설계하다.
+          </h1>
+          <p class="hero-lead">
+            에버미트(EVERMEAT)는 3D 프린팅 정밀 적층 기술로 대체육을 만듭니다.
+            단순히 재료를 섞어 빚는 방식으로는 닿을 수 없는
+            <strong>고기의 근섬유 결</strong>과 <strong>단백질·지방 마블링의 조화</strong>를
+            층층이 쌓아 올립니다.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#simulator">
+              3D 적층 시뮬레이터 보기
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m13 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a class="btn btn-ghost-light" href="#cuts">에버미트 컷 라인업</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-spec-bar">
+        <div class="container spec-bar-inner">
+          <div class="spec-item">
+            <span class="spec-key">적층 정밀도</span>
+            <span class="spec-val mono">0.24 mm Dual-Nozzle</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-key">핵심 구조</span>
+            <span class="spec-val">지향성 식물성 근섬유 + 미세 지방 마블링</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-key">브랜드 · 상표</span>
+            <span class="spec-val mono">EVERMEAT® / 에버미트</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY 3D PRINTING: MICROSTRUCTURE COMPARISON -->
+    <section class="section section-stone" id="why-3d">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-text">
+            <h2 class="section-title">
+              왜 오직 3D 프린팅만이<br />
+              고기의 진짜 식감을 만들 수 있는가
+            </h2>
+            <p class="body-lg">
+              우리가 고기를 씹을 때 느끼는 육즙과 탄력은 맛 성분만으로 만들어지지 않습니다.
+              가늘고 질긴 <strong>근섬유 다발의 방향성(결)</strong>과, 그 사이사이를
+              정교하게 채운 <strong>지방(마블링)이 열에 녹아드는 구조</strong>에서 비롯됩니다.
+            </p>
+            <p class="body-base">
+              기존의 대체육은 식물성 단백질을 분쇄해 한데 섞어 압출하는 방식이라
+              다짐육 패티에는 어울리지만, 결이 찢어지는 통고기 스테이크의 구조는 재현하기 어렵습니다.
+              에버미트는 단백질 노즐과 식물성 지방 노즐을 독립 제어하는 3D 프린팅으로
+              부위별 조직 구조를 데이터로 설계하고 그대로 출력합니다.
+            </p>
+
+            <dl class="thesis-points">
+              <div class="thesis-row">
+                <dt>결의 방향성 제어</dt>
+                <dd>압출 경로(Toolpath)에 따라 단백질 섬유가 한 방향으로 정렬되어, 결을 따라 찢어지는 탄력 있는 저작감을 만듭니다.</dd>
+              </div>
+              <div class="thesis-row">
+                <dt>단백질과 지방의 공간적 조화</dt>
+                <dd>지방을 무작위로 섞지 않고 근섬유 다발 사이의 미세 채널에 배치해, 구웠을 때 육즙이 빠져나가지 않고 머물도록 설계합니다.</dd>
+              </div>
+              <div class="thesis-row">
+                <dt>부위별 맞춤 레시피 출력</dt>
+                <dd>담백한 안심부터 마블링이 풍부한 꽃등심까지, 단백질·지방 비율과 결의 밀도를 디지털 설계도로 정밀하게 조율합니다.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="micro-lab">
+            <div class="micro-header">
+              <h3 class="micro-title">조직 단면 구조 비교</h3>
+              <div class="segmented" role="tablist" aria-label="조직 구조 비교 모드">
+                <button type="button" class="seg-btn is-active" data-compare-mode="split" role="tab" aria-selected="true">좌우 비교</button>
+                <button type="button" class="seg-btn" data-compare-mode="conventional" role="tab" aria-selected="false">기존 혼합형</button>
+                <button type="button" class="seg-btn" data-compare-mode="evermeat" role="tab" aria-selected="false">에버미트 3D</button>
+              </div>
+            </div>
+
+            <div class="micro-stage">
+              <canvas
+                id="micro-canvas"
+                width="640"
+                height="460"
+                aria-label="기존 분쇄 혼합 대체육과 에버미트 3D 적층 대체육의 조직 단면 비교 애니메이션"
+              ></canvas>
+              <div class="micro-overlay-labels" id="micro-labels">
+                <span class="micro-tag micro-tag-left">기존 혼합 성형 · 무작위 입자</span>
+                <span class="micro-tag micro-tag-right">EVERMEAT 3D · 정렬된 결 + 마블링</span>
+              </div>
+            </div>
+
+            <div class="micro-slider-wrap" id="micro-slider-wrap">
+              <label for="compare-slider" class="micro-slider-label">
+                <span>단면 비교 슬라이더</span>
+                <span class="mono" id="compare-percent">50%</span>
+              </label>
+              <input
+                type="range"
+                id="compare-slider"
+                min="8"
+                max="92"
+                value="50"
+                class="range-input"
+              />
+            </div>
+
+            <div class="micro-legend">
+              <span class="legend-item"><i class="swatch swatch-protein"></i>식물성 단백질 근섬유</span>
+              <span class="legend-item"><i class="swatch swatch-lipid"></i>식물성 지방 마블링</span>
+              <span class="legend-item"><i class="swatch swatch-bind"></i>천연 결착 매트릭스</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 3D PRINTING SIMULATOR & PROCESS -->
+    <section class="section section-oxblood" id="simulator">
+      <div class="container">
+        <div class="section-head-split">
+          <h2 class="section-title section-title-light">
+            한 층씩 쌓아 올리는<br />
+            에버미트 3D 프린팅 공정
+          </h2>
+          <p class="body-light">
+            아래 시뮬레이터에서 부위별 컷을 선택하거나 지방 마블링 비율을 직접 조절해 보세요.
+            듀얼 노즐이 식물성 단백질 섬유와 지방 결을 실시간으로 적층하는 원리를 확인할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="sim-workspace">
+          <div class="sim-canvas-panel">
+            <div class="sim-telemetry-top">
+              <div class="telemetry-group">
+                <span class="telemetry-dot" id="sim-status-dot"></span>
+                <span class="mono" id="sim-status-text">PRINTING ACTIVE</span>
+              </div>
+              <div class="telemetry-group mono">
+                <span id="sim-layer-readout">LAYER 01 / 36</span>
+                <span class="divider-pipe">|</span>
+                <span id="sim-ratio-readout">PROTEIN 78% · LIPID 22%</span>
+              </div>
+            </div>
+
+            <canvas
+              id="printer-canvas"
+              width="860"
+              height="520"
+              aria-label="에버미트 3D 프린팅 듀얼 노즐 적층 애니메이션 시뮬레이터"
+            ></canvas>
+
+            <div class="sim-canvas-footer">
+              <div class="sim-view-tabs" role="tablist" aria-label="시뮬레이션 시점 선택">
+                <button type="button" class="sim-tab is-active" data-sim-view="extrude" role="tab" aria-selected="true">
+                  3D 적층 프린팅
+                </button>
+                <button type="button" class="sim-tab" data-sim-view="slice" role="tab" aria-selected="false">
+                  적층 단면(결·마블링)
+                </button>
+              </div>
+              <div class="sim-playback">
+                <button type="button" class="btn-tool" id="sim-toggle-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="6" y="4" width="4" height="16" />
+                    <rect x="14" y="4" width="4" height="16" />
+                  </svg>
+                  <span>일시정지</span>
+                </button>
+                <button type="button" class="btn-tool" id="sim-reset-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+                    <path d="M3 3v5h5" />
+                  </svg>
+                  <span>처음부터 적층</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="sim-controls" aria-label="3D 프린팅 레시피 제어">
+            <div class="control-block">
+              <h3 class="control-heading">부위별 결·마블링 프리셋</h3>
+              <div class="preset-list">
+                <button type="button" class="preset-btn is-active" data-preset="striploin">
+                  <span class="preset-name">채끝 등심 · Striploin</span>
+                  <span class="preset-meta mono">78% 단백질 · 22% 지방</span>
+                </button>
+                <button type="button" class="preset-btn" data-preset="ribeye">
+                  <span class="preset-name">꽃등심 · Ribeye</span>
+                  <span class="preset-meta mono">68% 단백질 · 32% 지방</span>
+                </button>
+                <button type="button" class="preset-btn" data-preset="tenderloin">
+                  <span class="preset-name">안심 · Tenderloin</span>
+                  <span class="preset-meta mono">90% 단백질 · 10% 지방</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-row">
+                <label for="marbling-range" class="control-heading">지방 마블링 비율</label>
+                <span class="mono control-value" id="marbling-value">22%</span>
+              </div>
+              <input
+                type="range"
+                id="marbling-range"
+                min="8"
+                max="38"
+                value="22"
+                class="range-input range-dark"
+              />
+              <div class="range-hints">
+                <span>담백한 살코기</span>
+                <span>풍부한 마블링</span>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-row">
+                <label for="density-range" class="control-heading">근섬유 결 밀도</label>
+                <span class="mono control-value" id="density-value">표준 결</span>
+              </div>
+              <input
+                type="range"
+                id="density-range"
+                min="1"
+                max="3"
+                step="1"
+                value="2"
+                class="range-input range-dark"
+              />
+              <div class="range-hints">
+                <span>부드러운 결</span>
+                <span>표준</span>
+                <span>탄탄한 결</span>
+              </div>
+            </div>
+
+            <div class="sim-recipe-note" id="sim-recipe-note">
+              균일한 직선 근섬유 다발 사이에 고르게 퍼진 마블링 채널을 배치해,
+              스테이크로 구웠을 때 씹는 맛과 육즙의 균형을 유지합니다.
+            </div>
+          </aside>
+        </div>
+
+        <!-- 4-STAGE PROCESS & REAL PHOTO -->
+        <div class="process-band">
+          <figure class="process-photo-wrap">
+            <img
+              src="assets/process-extrusion.jpg"
+              alt="듀얼 노즐 3D 푸드 프린터가 식물성 단백질 섬유와 지방 마블링 층을 정밀하게 압출하는 공정"
+              class="process-photo"
+              loading="lazy"
+            />
+            <figcaption class="photo-caption">
+              듀얼 노즐 압출 헤드가 단백질 페이스트와 식물성 지질을 분리 분사해 결 구조를 형성하는 공정 이미지
+            </figcaption>
+          </figure>
+
+          <ol class="process-steps">
+            <li class="process-step">
+              <span class="step-index mono">1단계</span>
+              <div>
+                <h3>식물성 단백질·지질 원료 배합</h3>
+                <p>대두·완두 기반 고순도 식물성 단백질 매트릭스와 천연 식물성 오일 기반 마블링 에멀전을 최적의 점도로 조제합니다.</p>
+              </div>
+            </li>
+            <li class="process-step">
+              <span class="step-index mono">2단계</span>
+              <div>
+                <h3>부위별 결·마블링 3D 슬라이싱</h3>
+                <p>실제 한우·프라임 컷의 단면 조직 데이터를 바탕으로, 층별 근섬유 방향과 지방 분포 좌표를 G-Code 경로로 변환합니다.</p>
+              </div>
+            </li>
+            <li class="process-step">
+              <span class="step-index mono">3단계</span>
+              <div>
+                <h3>듀얼 노즐 정밀 적층 프린팅</h3>
+                <p>저온 스테이지 위에서 단백질 노즐과 지방 노즐이 교차하며 수십 개 층의 미세 섬유 다발을 흔들림 없이 쌓아 올립니다.</p>
+              </div>
+            </li>
+            <li class="process-step">
+              <span class="step-index mono">4단계</span>
+              <div>
+                <h3>저온 결착 숙성 및 조리 검증</h3>
+                <p>적층된 섬유 간 결합력을 높이는 저온 숙성을 거쳐, 팬 시어링·그릴링 시 실제 고기처럼 마이야르 반응과 육즙을 구현합니다.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT LINEUP / TRADEMARK USAGE SHOWCASE -->
+    <section class="section section-stone" id="cuts">
+      <div class="container">
+        <div class="cuts-header">
+          <h2 class="section-title">에버미트 3D 대체육 컷 라인업</h2>
+          <p class="body-base cuts-intro">
+            에버미트(EVERMEAT)는 연구개발 중인 3D 구조화 대체육 라인업을 통해
+            가정용 스테이크부터 파인다이닝·외식 프랜차이즈까지 확장 가능한 컷을 설계합니다.
+          </p>
+        </div>
+
+        <div class="cuts-layout">
+          <figure class="cuts-visual">
+            <img
+              src="assets/cuts-seared.jpg"
+              alt="팬 시어링 후 슬라이스한 에버미트 3D 프린팅 대체육 스테이크 단면"
+              class="cuts-photo"
+              loading="lazy"
+            />
+            <figcaption class="cuts-photo-meta">
+              <span>EVERMEAT® R&amp;D 시제품 조리 연출</span>
+              <span class="mono">SEARED · MEDIUM STRUCTURE</span>
+            </figcaption>
+          </figure>
+
+          <div class="cuts-ledger">
+            <div class="cut-tabs" role="tablist" aria-label="에버미트 컷 선택">
+              <button type="button" class="cut-tab is-active" data-cut="prime-loin" role="tab" aria-selected="true">
+                에버미트 프라임 등심
+              </button>
+              <button type="button" class="cut-tab" data-cut="marbled-rib" role="tab" aria-selected="false">
+                에버미트 마블링 립아이
+              </button>
+              <button type="button" class="cut-tab" data-cut="chef-custom" role="tab" aria-selected="false">
+                에버미트 셰프 커스텀
+              </button>
+            </div>
+
+            <div class="cut-detail" id="cut-detail" aria-live="polite">
+              <h3 class="cut-name" id="cut-name">에버미트 프라임 등심 컷</h3>
+              <p class="cut-en mono" id="cut-en">EVERMEAT PRIME STRIPLOIN CUT · R&amp;D PROTOTYPE</p>
+              <p class="cut-desc" id="cut-desc">
+                촘촘하게 정렬된 직선 근섬유 다발과 균형 잡힌 마블링이 어우러진 대표 스테이크 컷입니다.
+                팬에 강불로 시어링했을 때 겉면의 고소한 크러스트와 결대로 부드럽게 찢어지는 속살을 동시에 경험할 수 있습니다.
+              </p>
+
+              <div class="ratio-visual">
+                <div class="ratio-labels">
+                  <span>단백질 결 <strong class="mono" id="cut-protein-pct">78%</strong></span>
+                  <span>지방 마블링 <strong class="mono" id="cut-lipid-pct">22%</strong></span>
+                </div>
+                <div class="ratio-bar" role="img" aria-label="단백질과 지방 비율 그래프">
+                  <div class="ratio-fill-protein" id="cut-protein-bar" style="width: 78%"></div>
+                  <div class="ratio-fill-lipid" id="cut-lipid-bar" style="width: 22%"></div>
+                </div>
+              </div>
+
+              <dl class="cut-specs">
+                <div>
+                  <dt>근섬유 결 특성</dt>
+                  <dd id="cut-grain">단방향 고밀도 미세 섬유 (0.24mm 적층)</dd>
+                </div>
+                <div>
+                  <dt>권장 조리법</dt>
+                  <dd id="cut-cooking">주물팬 강불 시어링 · 숯불 그릴</dd>
+                </div>
+                <div>
+                  <dt>적용 분야</dt>
+                  <dd id="cut-usage">스테이크 다이닝, 프리미엄 밀키트, 호텔 F&amp;B</dd>
+                </div>
+              </dl>
+
+              <a class="btn btn-primary" href="#contact">이 컷으로 시식 · 협업 문의하기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND ARCHIVE & MILESTONES -->
+    <section class="section section-stone-deep" id="archive">
+      <div class="container">
+        <div class="archive-head">
+          <h2 class="section-title">에버미트 브랜드 기록</h2>
+          <p class="body-base archive-intro">
+            에버미트(EVERMEAT®)는 등록상표를 기반으로 3D 프린팅 대체육의 조직 설계 연구,
+            제품 콘셉트 아카이빙, 그리고 식품·외식 파트너와의 협업을 이어가고 있습니다.
+          </p>
+        </div>
+
+        <ol class="archive-list">
+          <li class="archive-item">
+            <span class="archive-tag mono">TRADEMARK</span>
+            <div class="archive-body">
+              <h3>EVERMEAT® · 에버미트 공식 상표 등록 완료</h3>
+              <p>3D 프린팅 기반 대체육 및 식물성 구조화 식육 브랜드로서 고유 상표권을 정식 등록하고 브랜드 자산을 운영하고 있습니다.</p>
+            </div>
+          </li>
+          <li class="archive-item">
+            <span class="archive-tag mono">R&amp;D ARCHIVE</span>
+            <div class="archive-body">
+              <h3>듀얼 노즐 근섬유·마블링 3D 적층 구조 연구</h3>
+              <p>식물성 단백질 섬유의 방향성(결)과 지방 마블링의 공간 분포를 분리 적층하는 공정을 탐구하고 부위별 컷 사양을 정립했습니다.</p>
+            </div>
+          </li>
+          <li class="archive-item">
+            <span class="archive-tag mono">OFFICIAL WEB</span>
+            <div class="archive-body">
+              <h3>공식 브랜드 페이지 및 3D 적층 시뮬레이터 공개</h3>
+              <p>에버미트 컷 라인업 소개, 실시간 3D 적층 시뮬레이터, 시제품·파트너십·브랜드 제휴 공식 창구를 오픈했습니다.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT & PARTNERSHIP -->
+    <section class="section section-charcoal" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2 class="section-title section-title-light">
+            에버미트와 함께<br />
+            다음 세대의 고기를 만듭니다
+          </h2>
+          <p class="body-light">
+            3D 프린팅 대체육 공동 연구, 시제품·샘플 협의, 외식·식품 사업 제휴 및
+            EVERMEAT® 브랜드·상표 라이선스 관련 문의를 남겨주시면 담당자가 검토 후 회신드립니다.
+          </p>
+
+          <dl class="contact-meta">
+            <div>
+              <dt>공식 등록상표</dt>
+              <dd>EVERMEAT® (에버미트)</dd>
+            </div>
+            <div>
+              <dt>주요 사업 영역</dt>
+              <dd>3D 프린팅 기반 대체육 · 식물성 구조화 식육 연구개발</dd>
+            </div>
+            <div>
+              <dt>브랜드 담당</dt>
+              <dd>소경민</dd>
+            </div>
+            <div>
+              <dt>이메일 문의</dt>
+              <dd class="contact-email-row">
+                <a href="mailto:sorudals@gmail.com" class="contact-link mono">sorudals@gmail.com</a>
+                <button type="button" class="btn-copy" id="copy-email-btn" data-email="sorudals@gmail.com">복사</button>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="contact-form" id="inquiry-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="f-name">담당자 성함 <span class="req">*</span></label>
+              <input type="text" id="f-name" name="name" autocomplete="name" required placeholder="홍길동" />
+              <span class="field-error" id="err-name"></span>
+            </div>
+            <div class="field">
+              <label for="f-org">소속 / 브랜드명</label>
+              <input type="text" id="f-org" name="organization" autocomplete="organization" placeholder="회사 또는 레스토랑명" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="f-email">이메일 <span class="req">*</span></label>
+              <input type="email" id="f-email" name="email" autocomplete="email" required placeholder="name@company.co.kr" />
+              <span class="field-error" id="err-email"></span>
+            </div>
+            <div class="field">
+              <label for="f-topic">문의 유형</label>
+              <select id="f-topic" name="topic">
+                <option value="sample">시제품 시식 · 샘플 문의</option>
+                <option value="rnd">3D 푸드 프린팅 R&amp;D 협업</option>
+                <option value="b2b">F&amp;B · 유통 파트너십</option>
+                <option value="brand">브랜드 제휴 · 상표 라이선스 문의</option>
+                <option value="other">기타 문의</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-message">문의 내용 <span class="req">*</span></label>
+            <textarea
+              id="f-message"
+              name="message"
+              rows="4"
+              required
+              placeholder="관심 있는 부위, 협업 방향 또는 브랜드 제휴 관련 내용을 편하게 적어주세요."
+            ></textarea>
+            <span class="field-error" id="err-message"></span>
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn btn-primary" id="submit-btn">문의 내용 전달하기</button>
+            <p class="form-note">입력하신 내용은 문의 응대 목적 외에 사용되지 않습니다.</p>
+          </div>
+
+          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-lockup">
+          <svg class="brand-mark" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="10" fill="#240D0E"/>
+            <path d="M14 20C22 17 30 23 38 20C44 17.7 48 18.5 50 19.5" stroke="#E8DBC5" stroke-width="3.6" stroke-linecap="round"/>
+            <path d="M14 32C22 29 30 35 38 32C44 29.7 48 30.5 50 31.5" stroke="#C83E3B" stroke-width="4.6" stroke-linecap="round"/>
+            <path d="M14 44C22 41 30 47 38 44C44 41.7 48 42.5 50 43.5" stroke="#E8DBC5" stroke-width="3.6" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">
+            <strong class="brand-en">EVERMEAT®</strong>
+            <span class="brand-ko">에버미트</span>
+          </span>
+        </div>
+        <p class="footer-legal">
+          EVERMEAT® 및 에버미트는 정식 등록된 3D 프린팅 기반 대체육 브랜드 상표입니다.<br />
+          담당자: 소경민 · 이메일: <a href="mailto:sorudals@gmail.com" class="contact-link">sorudals@gmail.com</a>
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#why-3d">왜 3D인가</a>
+        <a href="#simulator">3D 적층 공정</a>
+        <a href="#cuts">제품 라인업</a>
+        <a href="#archive">브랜드 기록</a>
+        <a href="#contact">협업 문의</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="copyright-year">2026</span> EVERMEAT® (에버미트). All rights reserved.</p>
+      <p class="mono">3D-STRUCTURED ALTERNATIVE MEAT</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
